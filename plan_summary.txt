@@ -1,0 +1,5 @@
+plan
+Pro           5
+Basic         2
+Enterprise    1
+Name: count, dtype: int64
